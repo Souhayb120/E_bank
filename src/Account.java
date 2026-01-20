@@ -1,16 +1,21 @@
+import java.util.Scanner;
+
 public class Account {
     private int n_compte;
     private double sold_initial;
     private Client client;
+    private static int n_counter = 1;
 
-    public Account(int n_compte, double sold_initial, Client client) {
-        this.n_compte = n_compte;
+
+
+    public Account(double sold_initial , Client client) {
+        this.n_compte = n_counter++;
         this.sold_initial = sold_initial;
         this.client = client;
     }
 
 
-
+    Scanner sc = new Scanner(System.in);
     public int getN_compte() {
         return n_compte;
     }
@@ -27,17 +32,14 @@ public class Account {
         this.sold_initial = sold_initial;
     }
 
-
-
-    public void depot(){
-
+    public Client getClient() {
+        return client;
     }
-    public  void retrait(){
 
+    public void setClient(Client client) {
+        this.client = client;
     }
-    public void afficher_sold(){
 
-    }
 
 
     @Override

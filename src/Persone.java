@@ -2,9 +2,10 @@ public class Persone {
 private int id;
 private String name;
 private int age;
+static private int counter = 0;
 
-    public Persone(int id, String name, int age) {
-        this.id = id;
+    public Persone( String name, int age) {
+        this.id = counter++;
         this.name = name;
         this.age = age;
     }
